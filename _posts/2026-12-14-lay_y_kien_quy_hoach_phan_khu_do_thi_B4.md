@@ -6,8 +6,8 @@ date:       2026-12-14 00:00:01
 author:     tuongmai.com
 header-img: /img/post/b4/b4.png
 header-mask: 0.5
-catalog: true
-full-width: false
+catalog: false
+full-width: true
 tags:
     - Sử dụng đất
     - Giao thông
